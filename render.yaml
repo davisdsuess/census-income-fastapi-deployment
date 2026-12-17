@@ -1,0 +1,16 @@
+# Render Blueprint for the census income API.
+# Render deploys the main branch automatically, but only after the GitHub
+# checks (the CI workflow: flake8 + pytest) have passed for that commit.
+services:
+  - type: web
+    name: census-income-fastapi
+    runtime: python
+    plan: free
+    branch: main
+    autoDeployTrigger: checksPass
+    buildCommand: pip install -r requirements.txt && pip install -e .
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.0
