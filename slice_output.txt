@@ -1,0 +1,118 @@
+Model performance on slices of the test data (n = number of rows in the slice).
+
+=== Feature: education ===
+education = 10th | n = 204 | precision = 1.0000 | recall = 0.2000 | f1 = 0.3333
+education = 11th | n = 244 | precision = 1.0000 | recall = 0.2727 | f1 = 0.4286
+education = 12th | n = 79 | precision = 1.0000 | recall = 0.2500 | f1 = 0.4000
+education = 1st-4th | n = 28 | precision = 1.0000 | recall = 0.5000 | f1 = 0.6667
+education = 5th-6th | n = 51 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+education = 7th-8th | n = 120 | precision = 1.0000 | recall = 0.0000 | f1 = 0.0000
+education = 9th | n = 106 | precision = 1.0000 | recall = 0.1429 | f1 = 0.2500
+education = Assoc-acdm | n = 191 | precision = 1.0000 | recall = 0.4545 | f1 = 0.6250
+education = Assoc-voc | n = 274 | precision = 0.8333 | recall = 0.3529 | f1 = 0.4959
+education = Bachelors | n = 1096 | precision = 0.7411 | recall = 0.8581 | f1 = 0.7953
+education = Doctorate | n = 84 | precision = 0.8923 | recall = 0.9206 | f1 = 0.9062
+education = HS-grad | n = 2120 | precision = 0.8864 | recall = 0.2301 | f1 = 0.3653
+education = Masters | n = 318 | precision = 0.8418 | recall = 0.9066 | f1 = 0.8730
+education = Preschool | n = 9 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+education = Prof-school | n = 114 | precision = 0.8125 | recall = 0.9398 | f1 = 0.8715
+education = Some-college | n = 1475 | precision = 0.7324 | recall = 0.3714 | f1 = 0.4929
+
+=== Feature: workclass ===
+workclass = ? | n = 363 | precision = 0.6923 | recall = 0.5000 | f1 = 0.5806
+workclass = Federal-gov | n = 195 | precision = 0.6727 | recall = 0.4868 | f1 = 0.5649
+workclass = Local-gov | n = 389 | precision = 0.7677 | recall = 0.6333 | f1 = 0.6941
+workclass = Never-worked | n = 1 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+workclass = Private | n = 4597 | precision = 0.8136 | recall = 0.5580 | f1 = 0.6620
+workclass = Self-emp-inc | n = 222 | precision = 0.7647 | recall = 0.7712 | f1 = 0.7679
+workclass = Self-emp-not-inc | n = 500 | precision = 0.8333 | recall = 0.6294 | f1 = 0.7171
+workclass = State-gov | n = 245 | precision = 0.7344 | recall = 0.7121 | f1 = 0.7231
+workclass = Without-pay | n = 1 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+
+=== Feature: marital-status ===
+marital-status = Divorced | n = 883 | precision = 0.9118 | recall = 0.3010 | f1 = 0.4526
+marital-status = Married-AF-spouse | n = 5 | precision = 1.0000 | recall = 0.0000 | f1 = 0.0000
+marital-status = Married-civ-spouse | n = 2977 | precision = 0.7810 | recall = 0.6331 | f1 = 0.6993
+marital-status = Married-spouse-absent | n = 86 | precision = 1.0000 | recall = 0.2000 | f1 = 0.3333
+marital-status = Never-married | n = 2181 | precision = 1.0000 | recall = 0.3371 | f1 = 0.5042
+marital-status = Separated | n = 199 | precision = 1.0000 | recall = 0.3750 | f1 = 0.5455
+marital-status = Widowed | n = 182 | precision = 1.0000 | recall = 0.4545 | f1 = 0.6250
+
+=== Feature: occupation ===
+occupation = ? | n = 364 | precision = 0.6923 | recall = 0.5000 | f1 = 0.5806
+occupation = Adm-clerical | n = 819 | precision = 0.6842 | recall = 0.3171 | f1 = 0.4333
+occupation = Armed-Forces | n = 3 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+occupation = Craft-repair | n = 800 | precision = 0.7467 | recall = 0.3043 | f1 = 0.4324
+occupation = Exec-managerial | n = 808 | precision = 0.8202 | recall = 0.7698 | f1 = 0.7942
+occupation = Farming-fishing | n = 203 | precision = 0.9000 | recall = 0.4286 | f1 = 0.5806
+occupation = Handlers-cleaners | n = 252 | precision = 0.5714 | recall = 0.3333 | f1 = 0.4211
+occupation = Machine-op-inspct | n = 392 | precision = 0.8824 | recall = 0.2885 | f1 = 0.4348
+occupation = Other-service | n = 684 | precision = 1.0000 | recall = 0.1667 | f1 = 0.2857
+occupation = Priv-house-serv | n = 20 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+occupation = Prof-specialty | n = 818 | precision = 0.8031 | recall = 0.8500 | f1 = 0.8259
+occupation = Protective-serv | n = 121 | precision = 0.7619 | recall = 0.3810 | f1 = 0.5079
+occupation = Sales | n = 718 | precision = 0.7823 | recall = 0.5637 | f1 = 0.6553
+occupation = Tech-support | n = 189 | precision = 0.7647 | recall = 0.4561 | f1 = 0.5714
+occupation = Transport-moving | n = 322 | precision = 0.7500 | recall = 0.1967 | f1 = 0.3117
+
+=== Feature: relationship ===
+relationship = Husband | n = 2607 | precision = 0.7735 | recall = 0.6361 | f1 = 0.6981
+relationship = Not-in-family | n = 1636 | precision = 0.9474 | recall = 0.3273 | f1 = 0.4865
+relationship = Other-relative | n = 190 | precision = 0.7500 | recall = 0.3333 | f1 = 0.4615
+relationship = Own-child | n = 1032 | precision = 0.7500 | recall = 0.2000 | f1 = 0.3158
+relationship = Unmarried | n = 712 | precision = 1.0000 | recall = 0.3256 | f1 = 0.4912
+relationship = Wife | n = 336 | precision = 0.8547 | recall = 0.6250 | f1 = 0.7220
+
+=== Feature: race ===
+race = Amer-Indian-Eskimo | n = 73 | precision = 0.7500 | recall = 0.3333 | f1 = 0.4615
+race = Asian-Pac-Islander | n = 200 | precision = 0.6531 | recall = 0.6154 | f1 = 0.6337
+race = Black | n = 662 | precision = 0.8167 | recall = 0.5269 | f1 = 0.6405
+race = Other | n = 45 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+race = White | n = 5533 | precision = 0.7973 | recall = 0.5915 | f1 = 0.6792
+
+=== Feature: sex ===
+sex = Female | n = 2158 | precision = 0.8707 | recall = 0.5224 | f1 = 0.6531
+sex = Male | n = 4355 | precision = 0.7815 | recall = 0.6002 | f1 = 0.6789
+
+=== Feature: native-country ===
+native-country = ? | n = 125 | precision = 0.7297 | recall = 0.8438 | f1 = 0.7826
+native-country = Cambodia | n = 3 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+native-country = Canada | n = 28 | precision = 0.3333 | recall = 0.2000 | f1 = 0.2500
+native-country = China | n = 14 | precision = 0.7500 | recall = 0.7500 | f1 = 0.7500
+native-country = Columbia | n = 11 | precision = 0.0000 | recall = 1.0000 | f1 = 0.0000
+native-country = Cuba | n = 12 | precision = 1.0000 | recall = 0.5000 | f1 = 0.6667
+native-country = Dominican-Republic | n = 12 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+native-country = Ecuador | n = 3 | precision = 1.0000 | recall = 0.0000 | f1 = 0.0000
+native-country = El-Salvador | n = 21 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+native-country = England | n = 22 | precision = 0.7500 | recall = 0.4286 | f1 = 0.5455
+native-country = France | n = 2 | precision = 0.0000 | recall = 1.0000 | f1 = 0.0000
+native-country = Germany | n = 28 | precision = 0.8000 | recall = 0.5714 | f1 = 0.6667
+native-country = Greece | n = 4 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+native-country = Guatemala | n = 21 | precision = 1.0000 | recall = 0.5000 | f1 = 0.6667
+native-country = Haiti | n = 8 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+native-country = Honduras | n = 3 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+native-country = Hong | n = 3 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+native-country = Hungary | n = 2 | precision = 1.0000 | recall = 0.0000 | f1 = 0.0000
+native-country = India | n = 18 | precision = 0.7000 | recall = 1.0000 | f1 = 0.8235
+native-country = Iran | n = 12 | precision = 0.2500 | recall = 0.3333 | f1 = 0.2857
+native-country = Ireland | n = 2 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+native-country = Italy | n = 13 | precision = 1.0000 | recall = 0.6250 | f1 = 0.7692
+native-country = Jamaica | n = 21 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+native-country = Japan | n = 16 | precision = 0.8000 | recall = 0.5714 | f1 = 0.6667
+native-country = Laos | n = 2 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+native-country = Mexico | n = 111 | precision = 0.5000 | recall = 0.3333 | f1 = 0.4000
+native-country = Nicaragua | n = 11 | precision = 0.0000 | recall = 0.0000 | f1 = 0.0000
+native-country = Outlying-US(Guam-USVI-etc) | n = 4 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+native-country = Peru | n = 7 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+native-country = Philippines | n = 41 | precision = 0.6667 | recall = 0.6667 | f1 = 0.6667
+native-country = Poland | n = 12 | precision = 0.5000 | recall = 1.0000 | f1 = 0.6667
+native-country = Portugal | n = 7 | precision = 1.0000 | recall = 0.0000 | f1 = 0.0000
+native-country = Puerto-Rico | n = 22 | precision = 0.6667 | recall = 0.5000 | f1 = 0.5714
+native-country = Scotland | n = 4 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+native-country = South | n = 12 | precision = 1.0000 | recall = 0.1667 | f1 = 0.2857
+native-country = Taiwan | n = 7 | precision = 0.7500 | recall = 1.0000 | f1 = 0.8571
+native-country = Thailand | n = 7 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+native-country = Trinadad&Tobago | n = 4 | precision = 1.0000 | recall = 1.0000 | f1 = 1.0000
+native-country = United-States | n = 5835 | precision = 0.8021 | recall = 0.5846 | f1 = 0.6763
+native-country = Vietnam | n = 15 | precision = 1.0000 | recall = 0.0000 | f1 = 0.0000
+native-country = Yugoslavia | n = 8 | precision = 1.0000 | recall = 0.5000 | f1 = 0.6667
